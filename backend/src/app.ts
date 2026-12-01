@@ -19,6 +19,7 @@ const cookieOptions = { httpOnly: true, secure: production, sameSite: "lax" as c
 const allowedOrigins = new Set([
   new URL(process.env["APP_URL"] || "http://localhost:5173").origin,
   "https://doinggood-one.vercel.app",
+  "https://doinggoodeverywhere.tech",
 ]);
 const emailInput = z
   .string()
